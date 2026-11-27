@@ -1,0 +1,143 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    background-color: #141414;
+    color: #f1f1f1;
+}
+
+.contenedor {
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+.barra-superior {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #2e2e2e;
+}
+
+.caja-login,
+.panel-form,
+.destacado-box {
+    background-color: #1f1f1f;
+    border: 1px solid #333;
+    border-radius: 8px;
+    padding: 18px;
+    margin-bottom: 20px;
+}
+
+.caja-login {
+    max-width: 400px;
+    margin: 40px auto;
+}
+
+.campo {
+    margin-bottom: 12px;
+}
+
+.campo label {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 5px;
+    color: #ccc;
+}
+
+.campo input,
+.campo select,
+.barra-filtros select {
+    width: 100%;
+    padding: 8px 10px;
+    border-radius: 5px;
+    border: 1px solid #444;
+    background-color: #141414;
+    color: #fff;
+}
+
+.barra-filtros {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: 18px;
+}
+
+.barra-filtros select {
+    width: auto;
+    min-width: 200px;
+}
+
+button {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 5px;
+    background-color: #2e7d32;
+    color: #fff;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+button:hover {
+    background-color: #388e3c;
+}
+
+button.secundario {
+    background-color: #333;
+}
+
+button.secundario:hover {
+    background-color: #444;
+}
+
+button.marcado {
+    background-color: #c62828;
+}
+
+.grid-juegos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 14px;
+}
+
+.tarjeta {
+    background-color: #1f1f1f;
+    border: 1px solid #333;
+    border-radius: 8px;
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.tarjeta h3 {
+    margin: 0 0 8px 0;
+    font-size: 16px;
+}
+
+.dato {
+    font-size: 13px;
+    color: #d4d4d4;
+    margin: 4px 0;
+}
+
+.error {
+    color: #ff6b6b;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+.ayuda {
+    font-size: 12px;
+    color: #aaa;
+    margin-top: 12px;
+}

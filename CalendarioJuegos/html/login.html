@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Calendario de Lanzamientos</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+    <div class="caja-login">
+        <h2>Iniciar sesión</h2>
+        <form onsubmit="iniciarSesion(event)">
+            <div class="campo">
+                <label for="inputUser">Usuario</label>
+                <input type="text" id="inputUser" required placeholder="usuario o admin">
+            </div>
+            <div class="campo">
+                <label for="inputPass">Contraseña</label>
+                <input type="password" id="inputPass" required placeholder="1234">
+            </div>
+            <button type="submit">Entrar</button>
+            <div id="errorMsg" class="error"></div>
+        </form>
+
+    <script src="../js/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel Administrador - Lanzamientos</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+    <div class="contenedor">
+        <div class="barra-superior">
+            <div>
+                <h1>Panel de Administrador</h1>
+                <small id="info-admin"></small>
+            </div>
+            <button type="button" class="secundario" onclick="cerrarSesion()">Cerrar sesión</button>
+        </div>
+
+        <div class="destacado-box">
+            <h2>Lanzamiento más esperado por los usuarios</h2>
+            <div id="mas-esperado-box"></div>
+        </div>
+
+        <div class="panel-form">
+            <h2>Agregar nuevo lanzamiento</h2>
+            <form id="form-nuevo-lanzamiento">
+                <div class="campo">
+                    <label for="nombre">Nombre del juego</label>
+                    <input type="text" id="nombre" required placeholder="Ej. Silent Fog">
+                </div>
+                <div class="campo">
+                    <label for="fecha">Fecha de lanzamiento</label>
+                    <input type="date" id="fecha" required>
+                </div>
+                <div class="campo">
+                    <label for="autor">Autor / Estudio</label>
+                    <input type="text" id="autor" required placeholder="Ej. Night Studio">
+                </div>
+                <div class="campo">
+                    <label for="precio">Precio</label>
+                    <input type="text" id="precio" required placeholder="Ej. $49.99 USD">
+                </div>
+                <div class="campo">
+                    <label for="genero">Género</label>
+                    <select id="genero" required>
+                        <option value="Terror">Terror</option>
+                        <option value="Acción">Acción</option>
+                        <option value="RPG">RPG</option>
+                        <option value="Aventura">Aventura</option>
+                        <option value="Estrategia">Estrategia</option>
+                    </select>
+                </div>
+                <div class="campo">
+                    <label for="imagenArchivo">Imagen desde tu equipo (opcional)</label>
+                    <input type="file" id="imagenArchivo" accept="image/*">
+                </div>
+                <button type="submit">Guardar lanzamiento</button>
+            </form>
+        </div>
+
+        <h2>Todos los lanzamientos (API + Admin)</h2>
+        <div id="lista-admin" class="grid-juegos"></div>
+    </div>
+
+    <script src="../js/auth.js"></script>
+    <script src="../js/lanzamientos.js"></script>
+    <script>
+        const sesion = exigirRol("Administrador");
+        if (sesion) {
+            document.getElementById("info-admin").textContent = `Sesión: ${sesion.user} (${sesion.rol})`;
+            iniciarVistaAdmin();
+        }
+    </script>
+</body>
+</html>
